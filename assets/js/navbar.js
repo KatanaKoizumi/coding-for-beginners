@@ -31,7 +31,7 @@ const navigator = `
         <li>
             <span class="opener">Beispielprojekte</span>
             <ul>
-                <li><a href="inworks.html">T-Rex Hüpf</a></li>
+                <li><a href="room-creator.html">Raumgestaltung</a></li>
             </ul>
         </li>
         <li><a href="resources.html">Extra Materialien</a></li>
