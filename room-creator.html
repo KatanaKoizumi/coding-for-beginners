@@ -109,7 +109,7 @@
 								<section>
 									<h2>Logik des Spiels</h2>
 									<div class="row">
-											<div class="col-6 col-12-medium">
+											<div class="col-6 col-12-medium" id="game-functions">
 												<h3>Wie funktioniert das Spiel?</h3>
 
 												<p>
@@ -187,37 +187,159 @@
 												</div>
 											</div>
 
-											<div class="col-6 col-12-medium">
-												
-											</div>
+											<!-- <div class="col-6 col-12-medium" id="schraenke">
+												<h3>Kategorie Schränke</h3>
+												<p>
+
+												</p>
+											</div> -->
 
 												
 									</div>
 								</section>	
 
 								<section>
-									<h2>Überschrift</h2>
+									<h2>Spiel vorbereiten - Positionen festlegen</h2>
+									<p>
+										Wir legen zuerst die Position aller wichtigen Knöpfe und Oberflächen fest. <br/>
+										Damit wir die Figuren auch durch die Gegend ziehen könnten aber sie immer am selben Ort im Spiel sind.
+									</p>
 									<div class="row">
 											<div class="col-6 col-12-small">
-												<h3>Sem turpis amet semper</h3>
-												<p><span class="image left"><img src="images/aboutbuttons/buttons4.png" alt="" />1. Button wählen</span></p>
-												<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat commodo eu sed ante lacinia. Sapien a lorem in integer ornare praesent commodo adipiscing arcu in massa commodo lorem accumsan at odio massa ac ac. Semper adipiscing varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
-											</div>
-											<div class="col-6 col-12-small">
-												<h3>Magna odio tempus commodo</h3>
-												<p><span class="image left"><img src="images/aboutbuttons/buttons4.png" alt="" />1. Button wählen</span></p>
-												<p>In arcu accumsan arcu adipiscing accumsan orci ac. Felis id enim aliquet. Accumsan ac integer lobortis commodo ornare aliquet accumsan erat tempus amet porttitor. Ante commodo blandit adipiscing integer semper orci eget. Faucibus commodo adipiscing mi eu nullam accumsan morbi arcu ornare odio mi adipiscing nascetur lacus ac interdum morbi accumsan vis mi accumsan.</p>
-											</div>
-											<div class="col-6 col-12-small">
-												<h3>Hintergrund auswählen</h3>
-												<p><span class="image left"><img src="images/scenes/bg2.png" alt="" /></span></p>
+												<h3>Menü Knopf</h3>
+												<p><span class="image left"><img src="images/roomcreator/rc-home-button.png" alt="" height="100rem"/></span></p>
+												<p><span class="image"><img src="images/roomcreator/1/script-menu-button.png" alt="" /></span></p>
 												<p>
-													
+													<br/>Die Position unseres Knopfes soll am Anfang des Spiels jedes Mal aufgerufen werden.
 												</p>
-												<p><span class="image"><img src="images/scenes/bg4.png" alt="" /></span></p>
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Menüoberfläche</h3>
+												<p><span class="image small left" ><img src="images/roomcreator/rc-menu-bg.png" alt="" height="150rem"/></span></p>
+												<p><span class="image"><img src="images/roomcreator/1/script-menu-bg.png" alt="" /></span></p>
+												<p>
+													<br/>Hier auch am Anfang des Spiels.
+												</p>												
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Mülleimer</h3>
+												<p><span class="image left"><img src="images/roomcreator/rc-trash-can.png" alt="" /></span></p>
+												<p><span class="image"><img src="images/roomcreator/1/script-trash-can.png" alt="" /></span></p>
+												<p>
+													Hier auch am Anfang des Spiels.
+												</p>												
 											</div>
 									</div>
 								</section>
+
+								<section>
+									<h2>Funktionen unseres Spiels grob einfügen</h2>
+									<p>
+										Wir wollen zuerst unsere gewünschten Funktionen, <br/>wie oben in <a href="#game-functions">Spiel Logik</a> beschrieben,
+										testen und einsetzen.
+									</p>
+									<div class="row">
+											<div class="col-6 col-12-small">
+												<h3>Ziehen von Möbeln</h3>
+												<p><span class="image left"><img src="images/roomcreator/shelves/shelve-small.png" alt="" height="100rem"/></span></p>
+												<p><span class="image"><img src="images/roomcreator/2/script-shelve.png" alt="" /></span></p>
+												<p>
+													Für eine der Möbelfiguren können wir diese Blöcke zusammen stecken. <br/>
+													Damit kann man dann im Spiel den Block durch die Gegend ziehen. <br/>
+													Probiere es aus wenn du auf die grüne Flagge klickst.
+												</p>												
+											</div>
+											<div class="col-6 col-12-small"></div>
+											<div class="col-6 col-12-small" id="menu-1">
+												<h3>Knopf für das Menü - 1</h3>
+												<p><span class="image left"><img src="images/roomcreator/rc-home-button.png" alt="" height="100rem"/></span></p>
+												<p><span class="image"><img src="images/roomcreator/2/script-menu-button.png" alt="" /></span></p>
+												<p>
+													Erstelle die Nachricht "open menu" und setze dann diese Blöcke zusammen. <br/>
+													Damit kann er dann der Menüoberfläche sagen, dass sie sich zeigen soll.
+												</p>												
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Knopf für das Menü - 2</h3>
+												<p><span class="image left"><img src="images/roomcreator/rc-menu-bg.png" alt="" height="150rem"/></span></p>
+												<p><span class="image"><img src="images/roomcreator/2/script-menu-ui.png" alt="" /></span></p>
+												<p>
+													<br/>Füge der Menüoberfläche diese Blöcke hinzu.<br/>
+													Jetzt zeigt sie sich jedes Mal wenn der Menü Knopf gedrückt wird.
+												</p>												
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Knopf für das Menü - 3</h3>
+												<p><span class="image left"><img src="images/roomcreator/rc-home-button.png" alt="" height="100rem"/></span></p>
+												<p><span class="image"><img src="images/roomcreator/2/script-menu-button2.png" alt="" /></span></p>
+												<p>
+													Wir ändern den Code aus <a href="#menu-1">Schritt 1</a> oben etwas ab.<br/>
+													Wir wollen nämlich, dass der Knopf das Menü öffnet und wieder schließt.<br/>
+													Dafür erstellen wir eine Variable namens "menu page" mit der wir prüfen ob das Menü schon offen ist.<br/>
+													Wenn die Variable 1 ist wird das Menü geöffnet.<br/>
+													Wenn sie 2 ist wird das Menü geschlossen.<br/>
+												</p>												
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Knopf für das Menü - 4</h3>
+												<p><span class="image left"><img src="images/roomcreator/rc-home-button.png" alt="" height="100rem"/></span></p>
+												<p><span class="image"><img src="images/roomcreator/2/script-menu-button3.png" alt="" /></span></p>
+												<p>
+													Wir fügen unserem Codeblock aus <a href="#menu-1">Schritt 1</a> diese Blöcke hinzu.<br/>
+													Wir wollen, dass unser Menü am Anfang immer versteckt ist und unsere Variable auf null gesetzt wird.
+												</p>												
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Knopf für das Menü - 5</h3>
+												<p><span class="image left"><img src="images/roomcreator/rc-menu-bg.png" alt="" height="150rem" /></span></p>
+												<p><span class="image"><img src="images/roomcreator/2/script-menu-ui2.png" alt="" /></span></p>
+												<p>
+													<br/>Unserer Menüoberfläche geben wir jetzt noch diese Blöcke.<br/>
+													Dann versteckt sie sich wenn wir den Menü Knopf drücken.
+												</p>												
+											</div>
+											
+											<div class="col-6 col-12-small"></div>
+
+											<div class="col-6 col-12-small">
+												<h3>Mülleimer animieren</h3>
+												<p><span class="image left"><img src="images/roomcreator/rc-trash-can.png" alt="" /></span></p>
+												<p><span class="image"><img src="images/roomcreator/2/script-trash-can.png" alt="" /></span></p>
+												<p>
+													Wir geben dem Mülleimer eine Animation, dass er sich öffnet wenn wir mit dem Mauszeiger über ihm schweben.
+												</p>												
+											</div>
+
+									</div>
+								</section>
+								<section>
+									<h2>Mehr Anleitung kommt noch....</h2>
+								</section>
+
+								<!-- <section>
+									<h2>Schritt</h2>
+									<p>
+										
+									</p>
+									<div class="row">
+											<div class="col-6 col-12-small">
+												<h3>Mülleimer</h3>
+												<p><span class="image left"><img src="images/roomcreator/" alt="" /></span></p>
+												<p><span class="image"><img src="images/roomcreator/" alt="" /></span></p>
+												<p>
+													
+												</p>												
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Mülleimer</h3>
+												<p><span class="image left"><img src="images/roomcreator/" alt="" /></span></p>
+												<p><span class="image"><img src="images/roomcreator/" alt="" /></span></p>
+												<p>
+													
+												</p>												
+											</div>
+									</div>
+								</section> -->
 
 						</div>
 					</div>
