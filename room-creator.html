@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Raumgestaltung - Scratch Programmieren</title>
+		<title>Meine Zimmer - Scratch Programmieren</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -30,12 +30,12 @@
 								<section id="banner">
 									<div class="content">
 										<header>
-											<h1>Raumgestaltung<br />
-											mit Scratch</h1>
+											<h1>Meine Zimmer<br />
+											</h1>
 											<p>Hast du alle Möbel schon gesehen?</p>
 										</header>
 										<p>
-											Hier lernst du wie du ein Spiel machen kannst um Räume zu gestalten.
+											Hier findest du die Anleitung zum Beispielprojekt "Meine Zimmer".
 										</p>
 									</div>
 									<span class="image object">
@@ -61,6 +61,16 @@
 									</p>
 
 									<span class="image main"><img src="images/roomcreator/rc-base-project.png" alt="" />
+
+
+									<hr class="major" />
+
+									<h2>Schonmal Anspielen</h2>
+									<p>
+										Wenn du das Projekt schonmal spielen willst kannst du die finale Version hier herunter laden:
+									</p>
+									<a href="documents/room-creator-final2.sb3" class="button primary icon solid fa-download" download="room-creator-final.sb3">Scratch Datei Endversion</a>
+
 
 									<hr class="major" />
 
@@ -91,15 +101,123 @@
 									</p>
 									<a href="https://penzilla.itch.io/top-down-retro-interior" class="button icon solid fa-search">Itch.io Webseite zu den Grafiken - Künstler Penzilla Design</a>
 									
-									<hr class="major" />
-									<h2>Schonmal Anspielen</h2>
-									<p>
-										Wenn du das Projekt schonmal spielen willst kannst du die finale Version hier herunter laden:
-									</p>
-									<a href="documents/room-creator-final2.sb3" class="button primary icon solid fa-download" download="room-creator-final.sb3">Scratch Datei Endversion</a>
+									
 								</section>
 
-								
+	
+
+								<section>
+									<h2>Logik des Spiels</h2>
+									<div class="row">
+											<div class="col-6 col-12-medium">
+												<h3>Wie funktioniert das Spiel?</h3>
+
+												<p>
+													Das Spiel soll einen Hintergrund haben auf dem wir Möbel ziehen und platzieren können.
+													Wir möchten ein Menü über das wir die einzelnen Möbel auswählen können.
+													Wir brauchen auch eine Funktion, um Möbel die wir nicht mehr wollen zu löschen.
+												</p>
+
+												<p>
+													Zusammengefasst haben wir folgende Punkte die unser Spiel können soll:
+													<ul>
+														<li>Ziehen von Möbeln</li>
+														<li>Ein Knopf für ein Menü</li>
+														<li>Eine Menüoberfläche</li>
+														<li>Knöpfe innerhalb des Menüs</li>
+														<li>Ein Mülleimer zum Löschen</li>
+													</ul>
+												</p>
+											</div>
+											<div class="col-6 col-12-medium">
+												<div class="box alt">
+													<div class="row gtr-50 gtr-uniform">
+														<div class="col-2"><span class="image fit"><img src="images/roomcreator/rc-furniture-example.png" alt="Möbel Beispiel" title="Möbel Beispiel"/></span></div>
+														<div class="col-2"><span class="image fit"><img src="images/roomcreator/rc-home-button.png" alt="Menü Knopf" title="Menü Knopf"/></span></div>
+														<div class="col-2"><span class="image fit"><img src="images/roomcreator/rc-menu-bg.png" alt="Menüoberfläche" title="Menüoberfläche"/></span></div>
+														<div class="col-2"><span class="image fit"><img src="images/roomcreator/rc-green-tick.png" alt="Grüner Haken" title="Grüner Haken"/></span></div>
+														<div class="col-2"><span class="image fit"><img src="images/roomcreator/rc-arrow-right.png" alt="Pfeil nach rechts" title="Pfeil nach rechts"/></span></div>
+														<div class="col-2"><span class="image fit"><img src="images/roomcreator/rc-trash-can.png" alt="Mülleimer" title="Mülleimer" /></span></div>
+													</div>
+												</div>
+											</div>
+
+											<div class="col-6 col-12-small">
+												<h3>Kategorien</h3>
+												<!-- <p><span class="image left"><img src="images/scenes/bg2.png" alt="" /></span></p> -->
+												<p>
+													Wir haben sehr viele Möbel und Farben für Möbel in dem Basisprojekt.
+													Also werden die Möbel in einzelne Kategorien unterteilt. 
+													Im Basisprojekt sind es insgesamt 9 verschiedene Kategorien.
+												</p>
+												<p>
+													Die Kategorien nennen sich:
+													<ul>
+														<li>Schränke</li>
+														<li>Küche</li>
+														<li>Sitze</li>
+														<li>Tische</li>
+														<li>Teppiche</li>
+														<li>Badezimmer</li>
+														<li>Licht</li>
+														<li>Treppen & co</li>
+														<li>Anderes</li>
+													</ul>
+												</p>
+												<p>
+													Die Kategorien haben auch schon Bilder im Basisprojekt also musst du die nicht selbst machen.
+												</p>
+												<!-- <p><span class="image"><img src="images/scenes/bg4.png" alt="" /></span></p> -->
+											</div>	
+											<div class="col-6 col-12-medium">
+												<div class="box alt">
+													<div class="row gtr-50 gtr-uniform">
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Schränke.png" alt="Schränke" title="Schränke"/></span></div>
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Küche.png" alt="Küche" title="Küche"/></span></div>
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Sitzgelegenheiten.png" alt="Sitze" title="Sitze"/></span></div>
+														<!-- Break -->
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Tische.png" alt="Tische" title="Tische"/></span></div>
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Teppiche.png" alt="Teppiche" title="Teppiche"/></span></div>
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Badezimmer.png" alt="Badezimmer" title="Badezimmer"/></span></div>
+														<!-- Break -->
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Licht.png" alt="Licht" title="Licht"/></span></div>
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Treppen & co.png" alt="Treppen & co" title="Treppen & co"/></span></div>
+														<div class="col-4"><span class="image fit"><img src="images/roomcreator/categories/Anderes.png" alt="Anderes" title="Anderes"/></span></div>
+													</div>
+												</div>
+											</div>
+
+											<div class="col-6 col-12-medium">
+												
+											</div>
+
+												
+									</div>
+								</section>	
+
+								<section>
+									<h2>Überschrift</h2>
+									<div class="row">
+											<div class="col-6 col-12-small">
+												<h3>Sem turpis amet semper</h3>
+												<p><span class="image left"><img src="images/aboutbuttons/buttons4.png" alt="" />1. Button wählen</span></p>
+												<p>Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor sem non mi integer non faucibus ornare mi ut ante amet placerat aliquet. Volutpat commodo eu sed ante lacinia. Sapien a lorem in integer ornare praesent commodo adipiscing arcu in massa commodo lorem accumsan at odio massa ac ac. Semper adipiscing varius montes viverra nibh in adipiscing blandit tempus accumsan.</p>
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Magna odio tempus commodo</h3>
+												<p><span class="image left"><img src="images/aboutbuttons/buttons4.png" alt="" />1. Button wählen</span></p>
+												<p>In arcu accumsan arcu adipiscing accumsan orci ac. Felis id enim aliquet. Accumsan ac integer lobortis commodo ornare aliquet accumsan erat tempus amet porttitor. Ante commodo blandit adipiscing integer semper orci eget. Faucibus commodo adipiscing mi eu nullam accumsan morbi arcu ornare odio mi adipiscing nascetur lacus ac interdum morbi accumsan vis mi accumsan.</p>
+											</div>
+											<div class="col-6 col-12-small">
+												<h3>Hintergrund auswählen</h3>
+												<p><span class="image left"><img src="images/scenes/bg2.png" alt="" /></span></p>
+												<p>
+													
+												</p>
+												<p><span class="image"><img src="images/scenes/bg4.png" alt="" /></span></p>
+											</div>
+									</div>
+								</section>
 
 						</div>
 					</div>
